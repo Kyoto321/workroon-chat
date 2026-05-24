@@ -1,0 +1,163 @@
+.worknoon-chat-launcher {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 99998;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #0284c7;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.4);
+  border: none;
+}
+
+.worknoon-chat-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 92px;
+  z-index: 99999;
+  width: 380px;
+  max-width: calc(100vw - 32px);
+  height: 520px;
+  max-height: calc(100vh - 120px);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.18);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+}
+
+.worknoon-chat-panel[hidden] {
+  display: none !important;
+}
+
+.worknoon-chat-root--inline .worknoon-chat-panel {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  width: 100%;
+  max-width: 480px;
+  margin: 1rem auto;
+}
+
+.worknoon-chat-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #0284c7;
+  color: #fff;
+}
+
+.worknoon-chat-panel__close {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.worknoon-chat-guest {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.worknoon-chat-guest input {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.worknoon-chat-status {
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.worknoon-chat-status--error {
+  color: #dc2626;
+}
+
+.worknoon-chat-panel__messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #f8fafc;
+}
+
+.worknoon-chat-empty {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.worknoon-chat-bubble {
+  max-width: 80%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.worknoon-chat-bubble--own {
+  align-self: flex-end;
+  background: #0284c7;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.worknoon-chat-bubble--other {
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-bottom-left-radius: 4px;
+}
+
+.worknoon-chat-panel__footer {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid #e2e8f0;
+  background: #fff;
+}
+
+.worknoon-chat-panel__footer input {
+  flex: 1;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.worknoon-chat-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #f1f5f9;
+}
+
+.worknoon-chat-btn--primary {
+  background: #0284c7;
+  color: #fff;
+}
+
+.worknoon-chat-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
